@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "py-m3.1"
+    bucket = "py-tfstate-255945442255"
     key    = "py/m3_2_tf_ci/terraform.tfstate"
     region = "us-east-1"
   }
